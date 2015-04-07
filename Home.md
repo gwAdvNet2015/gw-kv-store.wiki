@@ -1,1 +1,1 @@
-GW-KV is a networked, in-memory key-value store created by students at George Washington University as part of **[CSCI 6907.11 Advanced Network Programming](https://github.com/gwAdvNet2015/adv-net-samples/wiki)**.
+GW-KV is a networked, in-memory key-value store created by students at George Washington University as part of **[CSCI 6907.11 Advanced Network Systems Programming](https://github.com/gwAdvNet2015/adv-net-samples/wiki)**.
